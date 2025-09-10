@@ -1,0 +1,12 @@
+body {
+  background: #f8f9fa;
+}
+.navbar-brand {
+  letter-spacing: 1px;
+}
+.card {
+  border-radius: 0.75rem;
+}
+#productsGrid .card {
+  min-height: 320px;
+}
